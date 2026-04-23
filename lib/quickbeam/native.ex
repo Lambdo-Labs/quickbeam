@@ -126,7 +126,7 @@ defmodule QuickBEAM.Native do
 
   use ZiglerPrecompiled,
     otp_app: :quickbeam,
-    base_url: "https://github.com/elixir-volt/quickbeam/releases/download/v#{@version}",
+    base_url: "https://github.com/Lambdo-Labs/quickbeam/releases/download/v#{@version}-fix1",
     version: @version,
     force_build: System.get_env("QUICKBEAM_BUILD") in ["1", "true"],
     targets: ~w(x86_64-linux-gnu aarch64-macos-none),
